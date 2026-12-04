@@ -513,7 +513,6 @@ def render_personalized_learning(get_engine):
             else "crnn"
         )
 
-        import hashlib
 
         paragraph_signature = (
             hashlib.sha256(
