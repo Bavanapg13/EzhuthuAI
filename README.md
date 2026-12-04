@@ -2,7 +2,7 @@
 
 ### AI-Powered Tamil Handwriting Recognition and Personalized Learning
 
-![Version](https://img.shields.io/badge/version-1.2-teal)
+![Version](https://img.shields.io/badge/version-1.2.1-teal)
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Application-red)
 ![Tests](https://img.shields.io/badge/Automated_Tests-Passed-green)

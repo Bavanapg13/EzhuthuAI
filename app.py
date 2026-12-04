@@ -800,4 +800,4 @@ elif page == "About Project":
 # FOOTER
 # ==========================================================
 
-st.caption("EzhuthuAI v1.0 · Tamil Handwriting Recognition · AI & ML Internship Project")
+st.caption("EzhuthuAI v1.2.1 · Tamil Handwriting Recognition · AI & ML Internship Project")

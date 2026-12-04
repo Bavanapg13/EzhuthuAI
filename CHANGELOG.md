@@ -1,5 +1,29 @@
 # EzhuthuAI Changelog
 
+
+## Version 1.2.1
+
+### Fixes
+
+- Corrected hashlib scope during handwriting upload.
+- Updated application footer and release version.
+
+### Live Verification
+
+- Personalized learning assessment verified.
+- Multiple-attempt progress chart verified.
+- Both paragraph recognition models verified.
+- Paragraph model switching and PDF export verified.
+- Blank image rejection verified across all three modules.
+
+### Known Limitations
+
+- Paragraph transcription may contain recognition errors.
+- Mobile compatibility requires separate verification.
+- Minor chart and metric-label formatting improvements remain.
+- Third-party licensing review remains pending.
+
+
 ## Version 1.2
 
 ### Improvements
