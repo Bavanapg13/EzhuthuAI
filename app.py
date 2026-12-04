@@ -22,6 +22,15 @@ from inference_engine import EzhuthuAIEngine
 # PAGE CONFIGURATION
 # ==========================================================
 
+
+from report_generator import (
+    generate_recognition_pdf,
+    generate_learning_pdf,
+    generate_progress_pdf,
+    generate_paragraph_pdf,
+    generate_analytics_pdf
+)
+
 st.set_page_config(
     page_title="EzhuthuAI | Tamil Handwriting Recognition",
     page_icon="✍️",
@@ -213,10 +222,14 @@ def display_result(result, key):
     )
 
     st.download_button(
-        label="Download Tamil text",
-        data=text.encode("utf-8"),
-        file_name=f"ezhuthuai_{key}.txt",
-        mime="text/plain",
+        "Download recognition report (PDF)",
+        data=generate_recognition_pdf(
+            text,
+            model_name=result.get("model", "Tamil OCR"),
+            inference_time=result.get("inference_time_seconds")
+        ),
+        file_name=f"ezhuthuai_{key}.pdf",
+        mime="application/pdf",
         key=f"download_{key}",
         width="stretch"
     )
@@ -650,10 +663,10 @@ elif page == "Model Analytics":
         )
 
         st.download_button(
-            "Download evaluation results",
-            data=comparison.to_csv(index=False).encode("utf-8"),
-            file_name="ezhuthuai_model_comparison.csv",
-            mime="text/csv"
+            "Download model evaluation report (PDF)",
+            data=generate_analytics_pdf(comparison),
+            file_name="ezhuthuai_model_evaluation.pdf",
+            mime="application/pdf"
         )
 
         st.caption(

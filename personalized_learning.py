@@ -18,6 +18,15 @@ from learning_engine import (
 from paragraph_engine import segment_lines
 
 
+
+from report_generator import (
+    generate_recognition_pdf,
+    generate_learning_pdf,
+    generate_progress_pdf,
+    generate_paragraph_pdf,
+    generate_analytics_pdf
+)
+
 def render_personalized_learning(get_engine):
 
     st.title("Personalized Learning")
@@ -294,14 +303,10 @@ def render_personalized_learning(get_engine):
             )
 
             st.download_button(
-                "Download learning report",
-                data=json.dumps(
-                    report,
-                    ensure_ascii=False,
-                    indent=2
-                ).encode("utf-8"),
-                file_name="ezhuthuai_learning_report.json",
-                mime="application/json"
+                "Download personalized learning report (PDF)",
+                data=generate_learning_pdf(report),
+                file_name="ezhuthuai_learning_report.pdf",
+                mime="application/pdf"
             )
 
     # --------------------------------------------------------
@@ -371,10 +376,12 @@ def render_personalized_learning(get_engine):
             )
 
             st.download_button(
-                "Download progress history",
-                df.to_csv(index=False).encode("utf-8-sig"),
-                file_name="ezhuthuai_progress.csv",
-                mime="text/csv"
+                "Download progress report (PDF)",
+                data=generate_progress_pdf(
+                    st.session_state.learning_history
+                ),
+                file_name="ezhuthuai_progress_report.pdf",
+                mime="application/pdf"
             )
 
             if st.button("Clear session progress"):
@@ -528,8 +535,8 @@ def render_personalized_learning(get_engine):
             )
 
             st.download_button(
-                "Download paragraph",
-                text.encode("utf-8"),
-                file_name="tamil_paragraph.txt",
-                mime="text/plain"
+                "Download paragraph report (PDF)",
+                data=generate_paragraph_pdf(text),
+                file_name="ezhuthuai_paragraph.pdf",
+                mime="application/pdf"
             )
