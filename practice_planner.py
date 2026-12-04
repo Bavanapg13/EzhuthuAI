@@ -136,34 +136,78 @@ def generate_practice_plan(report):
     errors = report.get("errors", [])
 
     focus_groups = []
+    target_letters = []
+
+    reference = str(
+        report.get("reference")
+        or report.get("reference_text")
+        or ""
+    )
 
     for error in errors:
 
-        expected = str(error.get("expected") or "")
-        observed = str(error.get("observed") or "")
+        expected = unicodedata.normalize(
+            "NFC",
+            str(error.get("expected") or "")
+        )
+
+        observed = unicodedata.normalize(
+            "NFC",
+            str(error.get("observed") or "")
+        )
 
         category = str(
             error.get("category", "")
         ).lower()
 
-        letters = unicodedata.normalize(
-            "NFC", expected + observed
-        )
+        combined = expected + observed
 
-        if "spacing" in category or "space" in category:
+        for item in [expected, observed]:
+
+            if item.strip() and any(
+                "\u0B80" <= c <= "\u0BFF"
+                for c in item
+            ):
+                target_letters.append(item)
+
+        matched = False
+
+        if (
+            "spacing" in category
+            or "space" in category
+            or expected == " "
+            or observed == " "
+        ):
             focus_groups.append("spacing")
+            matched = True
 
-        elif "vowel" in category or "pulli" in category:
+        if (
+            "vowel" in category
+            or "pulli" in category
+        ):
             focus_groups.append("vowels")
+            matched = True
 
-        elif "similar" in category:
+        for group in ["லளழ", "ரற", "நணன"]:
 
-            for group in ["லளழ", "ரற", "நணன"]:
+            expected_group = {
+                c for c in expected if c in group
+            }
 
-                if any(c in letters for c in group):
-                    focus_groups.append(group)
+            observed_group = {
+                c for c in observed if c in group
+            }
 
-        else:
+            if (
+                expected_group
+                and observed_group
+                and expected_group != observed_group
+            ):
+
+                focus_groups.append(group)
+                matched = True
+
+        if not matched:
             focus_groups.append("general")
 
     focus_groups = unique(focus_groups)
@@ -171,11 +215,25 @@ def generate_practice_plan(report):
     if not focus_groups:
         focus_groups = ["general"]
 
-    letters = []
-    words = list(report.get("recommendations", []))
+    letters = unique(target_letters)
+
+    words = list(
+        report.get("recommendations", [])
+    )
+
+    if reference.strip():
+        words.insert(0, reference.strip())
+
     sentences = []
     paragraphs = []
     focus = []
+
+    if target_letters:
+
+        focus.append(
+            "Focus on the following Tamil letter forms: "
+            + ", ".join(unique(target_letters))
+        )
 
     for group in focus_groups:
 
@@ -186,6 +244,20 @@ def generate_practice_plan(report):
         sentences.extend(bank["sentences"])
         paragraphs.append(bank["paragraph"])
         focus.append(bank["focus"])
+
+    if target_letters:
+
+        words = unique(words)
+
+        words.sort(
+            key=lambda word: (
+                word != reference.strip(),
+                -sum(
+                    letter in word
+                    for letter in unique(target_letters)
+                )
+            )
+        )
 
     if accuracy < 75:
 

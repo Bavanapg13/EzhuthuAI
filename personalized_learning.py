@@ -348,7 +348,7 @@ def render_personalized_learning(get_engine):
                     "Attempt": index,
                     "Accuracy (%)": item["accuracy"],
                     "Errors": item["total_errors"],
-                    "Level": item["level"],
+                    "Level": item.get("level", "Not recorded"),
                     "Reference": item["reference"],
                     "Date": item["timestamp"]
                 })
@@ -357,9 +357,84 @@ def render_personalized_learning(get_engine):
 
             st.subheader("Accuracy over time")
 
-            st.line_chart(
-                df.set_index("Attempt")[["Accuracy (%)"]]
+            import altair as alt
+
+            chart_data = df.copy()
+
+            chart_data["Attempt"] = (
+                chart_data["Attempt"].astype(int)
             )
+
+            base = alt.Chart(chart_data).encode(
+                x=alt.X(
+                    "Attempt:O",
+                    title="Practice attempt",
+                    sort="ascending"
+                ),
+                y=alt.Y(
+                    "Accuracy (%):Q",
+                    title="Accuracy (%)",
+                    scale=alt.Scale(domain=[0, 100])
+                ),
+                tooltip=[
+                    alt.Tooltip("Attempt:O"),
+                    alt.Tooltip(
+                        "Accuracy (%):Q",
+                        format=".2f"
+                    )
+                ]
+            )
+
+            trend = base.mark_line(
+                color="#0D9488",
+                strokeWidth=3
+            )
+
+            points = base.mark_circle(
+                color="#0D9488",
+                size=120,
+                opacity=1
+            )
+
+            labels = base.mark_text(
+                dy=-14,
+                fontSize=12,
+                color="#0D9488"
+            ).encode(
+                text=alt.Text(
+                    "Accuracy (%):Q",
+                    format=".1f"
+                )
+            )
+
+            target = alt.Chart(
+                pd.DataFrame({"Target": [90]})
+            ).mark_rule(
+                color="#64748B",
+                strokeDash=[6, 4]
+            ).encode(
+                y="Target:Q"
+            )
+
+            chart = (
+                target + trend + points + labels
+            ).properties(height=320)
+
+            st.altair_chart(
+                chart,
+                width="stretch"
+            )
+
+            st.caption(
+                "Dashed line: 90% practice target."
+            )
+
+            if len(chart_data) == 1:
+                st.info(
+                    "Your first assessment is recorded. "
+                    "Complete more exercises to track "
+                    "your learning progress."
+                )
 
             st.subheader("Error trend")
 
@@ -437,6 +512,36 @@ def render_personalized_learning(get_engine):
             if paragraph_model == "Fine-Tuned TrOCR"
             else "crnn"
         )
+
+        import hashlib
+
+        paragraph_signature = (
+            hashlib.sha256(
+                paragraph.getvalue()
+            ).hexdigest()
+            if paragraph is not None
+            else None,
+            paragraph_model,
+            ink_mode
+        )
+
+        if (
+            st.session_state.get(
+                "paragraph_input_signature"
+            ) != paragraph_signature
+        ):
+
+            st.session_state.pop(
+                "paragraph_text", None
+            )
+
+            st.session_state.pop(
+                "paragraph_result_model", None
+            )
+
+            st.session_state[
+                "paragraph_input_signature"
+            ] = paragraph_signature
 
         if paragraph is not None:
 
@@ -523,6 +628,8 @@ def render_personalized_learning(get_engine):
                         "\n".join(predictions)
                     )
 
+                    st.session_state.paragraph_result_model = paragraph_model
+
                 except Exception as error:
                     st.error(str(error))
 
@@ -536,7 +643,13 @@ def render_personalized_learning(get_engine):
 
             st.download_button(
                 "Download paragraph report (PDF)",
-                data=generate_paragraph_pdf(text),
+                data=generate_paragraph_pdf(
+                    text,
+                    model_name=st.session_state.get(
+                        "paragraph_result_model",
+                        "Paragraph Recognition"
+                    )
+                ),
                 file_name="ezhuthuai_paragraph.pdf",
                 mime="application/pdf"
             )

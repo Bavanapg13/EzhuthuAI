@@ -1,0 +1,109 @@
+{
+  "project": "EzhuthuAI",
+  "version": "1.2",
+  "automated_status": "PASSED",
+  "source_modules_passed": 7,
+  "learning_scenarios_passed": 6,
+  "application_pages_passed": 4,
+  "pdf_reports_passed": 7,
+  "progress_app_execution_passed": 4,
+  "chart_detection_passed": 4,
+  "chart_detection_pending": 0,
+  "independent_altair_validation": "PASSED",
+  "legacy_history": "PASSED",
+  "paragraph_source_validation": "PASSED",
+  "chart_results": [
+    {
+      "attempts": 1,
+      "scores": [
+        0
+      ],
+      "application_status": "PASSED",
+      "chart_status": "DETECTED"
+    },
+    {
+      "attempts": 1,
+      "scores": [
+        100.0
+      ],
+      "application_status": "PASSED",
+      "chart_status": "DETECTED"
+    },
+    {
+      "attempts": 2,
+      "scores": [
+        66.67,
+        100.0
+      ],
+      "application_status": "PASSED",
+      "chart_status": "DETECTED"
+    },
+    {
+      "attempts": 3,
+      "scores": [
+        0,
+        66.67,
+        100.0
+      ],
+      "application_status": "PASSED",
+      "chart_status": "DETECTED"
+    }
+  ],
+  "pdf_results": [
+    {
+      "filename": "01_recognition.pdf",
+      "pages": 1,
+      "status": "PASSED"
+    },
+    {
+      "filename": "02_correct_learning.pdf",
+      "pages": 6,
+      "status": "PASSED"
+    },
+    {
+      "filename": "03_targeted_learning.pdf",
+      "pages": 6,
+      "status": "PASSED"
+    },
+    {
+      "filename": "04_single_attempt_progress.pdf",
+      "pages": 3,
+      "status": "PASSED"
+    },
+    {
+      "filename": "05_multiple_attempt_progress.pdf",
+      "pages": 4,
+      "status": "PASSED"
+    },
+    {
+      "filename": "06_paragraph.pdf",
+      "pages": 1,
+      "status": "PASSED"
+    },
+    {
+      "filename": "07_model_analytics.pdf",
+      "pages": 8,
+      "status": "PASSED"
+    }
+  ],
+  "dependencies": {
+    "streamlit": "1.68.0",
+    "altair": "6.3.0",
+    "fpdf2": "2.9.0",
+    "uharfbuzz": "0.57.0",
+    "fonttools": "4.68.0",
+    "matplotlib": "3.10.0",
+    "pandas": "2.2.3",
+    "regex": "2025.11.3",
+    "Pillow": "11.3.0"
+  },
+  "pending_manual_checks": [
+    "Browser chart rendering",
+    "PDF visual layout",
+    "Live paragraph recognition",
+    "Stale paragraph result behavior",
+    "Invalid image handling",
+    "Mobile compatibility",
+    "Production deployment"
+  ]
+}

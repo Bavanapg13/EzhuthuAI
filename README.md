@@ -1,190 +1,318 @@
-# EzhuthuAI
+# EzhuthuAI | எழுத்து AI
 
-## Tamil Handwriting Recognition and Personalized Learning
+### AI-Powered Tamil Handwriting Recognition and Personalized Learning
 
-EzhuthuAI is an AI-powered educational prototype that
-recognizes Tamil handwriting and provides personalized
-writing practice through grapheme-level error analysis.
+![Version](https://img.shields.io/badge/version-1.2-teal)
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Application-red)
+![Tests](https://img.shields.io/badge/Automated_Tests-Passed-green)
+
+## Live Application
+
+https://ezhuthuai.streamlit.app/
+
+## Overview
+
+EzhuthuAI is an AI-powered Tamil handwriting recognition
+and personalized writing practice application.
+
+The system combines deep learning, transformer-based OCR,
+Tamil Unicode processing, paragraph segmentation,
+and adaptive educational recommendations.
 
 ## Key Features
 
-- Tamil handwritten word and sentence recognition
-- Dual-model recognition and comparison
-- Automatic image deskewing
-- Adaptive ink extraction
-- Multi-line paragraph segmentation
-- Tamil Unicode normalization
-- Personalized writing error analysis
-- Similar-letter confusion detection
-- Word-spacing error detection
-- Adaptive practice recommendations
-- Session-based progress tracking
-- Interactive Streamlit interface
-- UTF-8 text export
+- Tamil handwritten word recognition
+- Multi-word and sentence recognition
+- CRNN-BiLSTM with CTC decoding
+- Fine-tuned TrOCR Transformer
+- Side-by-side model comparison
+- Multi-line paragraph recognition
+- Automatic ink colour detection
+- Image deskewing and preprocessing
+- Grapheme-level writing assessment
+- Targeted Tamil letter recommendations
+- Adaptive practice difficulty
+- Personalized seven-day learning plans
+- Learning progress visualization
+- Tamil Unicode PDF reports
+- Editable recognition results
 
-## Model Architecture
+## System Architecture
 
-### Model 1: CRNN-BiLSTM
+```mermaid
+flowchart TD
+    A[Handwritten Tamil Image] --> B[Image Validation]
+    B --> C[Image Preprocessing]
+    C --> D{Recognition Model}
+    D --> E[CRNN-BiLSTM]
+    D --> F[Fine-Tuned TrOCR]
+    E --> G[Tamil Unicode Text]
+    F --> G
+    G --> H[Confirmed Transcription]
+    H --> I[Grapheme-Level Assessment]
+    I --> J[Error Classification]
+    J --> K[Personalized Practice]
+    K --> L[Progress Analytics]
+    L --> M[PDF Reports]
+```
 
-- Convolutional Neural Network
-- Bidirectional Long Short-Term Memory
-- Connectionist Temporal Classification
+## Dataset
+
+The project uses the uTHCD Tamil handwritten character
+dataset and derived sequence datasets.
+
+| Dataset property | Value |
+|---|---:|
+| Original labelled images | 62,870 |
+| Original test images | 28,080 |
+| Cleaned labelled images | 62,858 |
+| Character classes | 156 |
+| Character training samples | 50,286 |
+| Character validation samples | 6,286 |
+| Character test samples | 6,286 |
+| Mixed-domain training sequences | 8,192 |
+| Mixed-domain validation sequences | 1,280 |
+
+## Model 1: CRNN-BiLSTM
+
+The first recognition model combines convolutional
+feature extraction, bidirectional LSTM layers,
+and Connectionist Temporal Classification.
+
 - Total parameters: 410,014
+- Grayscale image input
+- Bidirectional sequence modelling
+- CTC greedy decoding
+- Tamil Unicode normalization
 
-### Model 2: Fine-Tuned TrOCR
+## Model 2: Fine-Tuned TrOCR
+
+The second model uses a pretrained Tamil handwriting
+transformer adapted for multi-word recognition.
 
 - Vision Transformer encoder
-- Transformer text decoder
+- Autoregressive transformer decoder
 - Extended Tamil tokenizer with space support
-- Selective fine-tuning
-- Total parameters: approximately 506.8 million
-- Trainable parameters during fine-tuning: 3.33%
+- Approximately 506.83 million total parameters
+- Approximately 16.87 million trainable parameters
+- Partial fine-tuning
+- Beam-search decoding
 
-## Handwriting Benchmark
+Pretrained model:
 
-Evaluation conducted on 20 handwritten samples.
+https://huggingface.co/Artificial-Soul/meenakshi_tamil_trocr
+
+## Experimental Results
+
+### Handwritten Evaluation - 20 Images
 
 | Metric | CRNN-BiLSTM | Fine-Tuned TrOCR |
 |---|---:|---:|
-| Exact Match Accuracy | 35.00% | 65.00% |
+| Exact match accuracy | 35.00% | 65.00% |
 | Character Error Rate | 23.89% | 6.48% |
 | Word Error Rate | 64.86% | 35.14% |
+| Single-word accuracy | 44.44% | 100.00% |
+| Multi-word accuracy | 27.27% | 36.36% |
 
-TrOCR achieved 100% exact-match accuracy on the nine
-single-word samples in this benchmark.
+TrOCR achieved a 30 percentage-point improvement
+in exact match accuracy and approximately 72.86%
+relative reduction in Character Error Rate.
+
+The single-word evaluation contains nine images.
+These results represent a small project benchmark
+and should not be generalized to all handwriting.
+
+### Mixed-Domain Validation - 1,280 Sequences
+
+| Metric | CRNN-BiLSTM | Fine-Tuned TrOCR |
+|---|---:|---:|
+| Exact match accuracy | 60.55% | 61.09% |
+| Character Error Rate | 5.42% | 12.38% |
+| Word Error Rate | 22.64% | 33.32% |
+
+CRNN metrics use Unicode-corrected predictions.
+
+TrOCR performed better on the small handwritten
+benchmark, while CRNN achieved lower error rates
+on the mixed-domain validation dataset.
 
 ## Paragraph Recognition
 
-Evaluation conducted on one real handwritten paragraph
-containing three lines.
+The paragraph recognition module supports:
 
-| Metric | CRNN-BiLSTM | TrOCR |
-|---|---:|---:|
-| Line Segmentation | 3/3 | 3/3 |
-| Line Accuracy | 66.67% | 33.33% |
-| Character Error Rate | 3.39% | 6.78% |
-| Word Error Rate | 14.29% | 57.14% |
+- Automatic ink detection
+- Blue and violet ink extraction
+- Grayscale handwriting processing
+- Image deskewing
+- Horizontal line segmentation
+- Individual line recognition
+- Combined paragraph transcription
+
+A three-line handwritten paragraph was successfully
+segmented into three candidate lines.
+
+Paragraph recognition remains experimental.
 
 ## Personalized Learning
 
-The learning engine uses Unicode grapheme alignment
-and rule-based error classification.
+The learning engine compares expected Tamil text
+with a user-confirmed transcription using
+grapheme-level edit distance.
 
-Supported error analysis:
+It identifies:
 
-- Similar Tamil letter confusion
 - Missing characters
 - Extra characters
-- Vowel-sign errors
+- Character substitutions
+- Similar Tamil letter confusion
+- Vowel-sign and pulli errors
 - Word-spacing errors
 
-Students confirm or correct the recognized transcription
-before receiving personalized writing feedback.
+### Example Assessment
 
-The application recommends exercises and adjusts practice
-difficulty based on recent performance.
+Expected text: கல்வி
 
-### Functional Testing
+Confirmed transcription: கள்வி
 
-- OCR recognition test cases: 3/3 passed
-- Simulated writing error cases: 4/4 passed
-- Adaptive difficulty recommendation: Passed
-- Progress tracking: Passed
+Assessment accuracy: 66.67%
 
-These controlled tests verify software functionality,
-not actual educational effectiveness.
+Priority letter forms: ல் and ள்
+
+The rule-based recommendation engine provides
+targeted letters, words, sentences, paragraphs,
+repetition counts and seven-day practice schedules.
+
+The assessment measures transcription correctness,
+not handwriting stroke quality.
+
+## PDF Reports
+
+EzhuthuAI supports five downloadable report categories:
+
+1. Handwriting recognition report
+2. Personalized learning report
+3. Learning progress report
+4. Paragraph recognition report
+5. Model performance evaluation report
+
+Tamil text is rendered using Unicode-compatible
+fonts and text shaping.
 
 ## Technology Stack
 
-- Python
-- TensorFlow
-- PyTorch
-- Hugging Face Transformers
-- OpenCV
-- NumPy
-- Pandas
-- Streamlit
-- Pillow
-- Matplotlib
-- JiWER
-
-## Project Structure
-
-    EzhuthuAI_App/
-        app.py
-        inference_engine.py
-        learning_engine.py
-        paragraph_engine.py
-        personalized_learning.py
-        requirements.txt
-        README.md
-        models/
-            crnn/
-            trocr/
-        assets/
-        results/
-        .streamlit/
+| Category | Technology |
+|---|---|
+| Programming | Python |
+| Deep Learning | TensorFlow, PyTorch |
+| Transformers | Hugging Face Transformers |
+| Image Processing | OpenCV, Pillow |
+| Data Analysis | NumPy, Pandas |
+| Visualization | Matplotlib, Altair |
+| Application | Streamlit |
+| PDF Generation | fpdf2, HarfBuzz |
+| Version Control | Git, GitHub, Git LFS |
+| Deployment | Streamlit Community Cloud |
 
 ## Installation
 
-Install the required dependencies:
+Clone the repository using an account with access.
 
-    pip install -r requirements.txt
+```bash
+git lfs install
+git clone https://github.com/Bavanapg13/EzhuthuAI.git
+cd EzhuthuAI
+git lfs pull
+python -m venv .venv
+```
 
-Launch the application:
+Activate the virtual environment, then run:
 
-    streamlit run app.py
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
 
-The TrOCR model requires approximately 2 GB of pretrained
-base weights during its first initialization if not cached.
+Use Python 3.13 and install the required dependencies.
 
-A compatible GPU is recommended for faster recognition.
+The first TrOCR initialization requires access to
+the pretrained Hugging Face model and sufficient memory.
 
-## Dataset and Model Attribution
+## Automated Testing
 
-- Tamil HWCR / uTHCD handwriting dataset
-- Meenakshi Tamil TrOCR pretrained model:
-  https://huggingface.co/Artificial-Soul/meenakshi_tamil_trocr
-- Original TrOCR research:
-  https://arxiv.org/abs/2109.10282
+| Test category | Result |
+|---|---|
+| Python source modules | 7/7 passed |
+| Learning scenarios | 6/6 passed |
+| Application pages | 4/4 passed |
+| PDF generation scenarios | 7/7 passed |
+| Progress chart scenarios | 4/4 passed |
+| Altair specification validation | 4/4 passed |
+| Chart detection | 4/4 passed |
+| Legacy history handling | Passed |
+| Dependency validation | Passed |
 
-Third-party datasets and models remain subject to
-their respective licenses.
+Automated regression testing is complete.
+
+Production browser rendering, mobile compatibility,
+PDF visual layout and live image-upload behaviour
+require separate manual verification.
 
 ## Limitations
 
-- Limited real handwriting evaluation dataset
-- Paragraph evaluation based on one real sample
-- Real black-ink handwriting requires broader testing
-- Recognition errors may require manual correction
-- Personalized recommendations are rule-based
-- Progress tracking is session-based
-- Educational effectiveness is not yet validated
-- Public deployment requires further verification
-- Cross-platform compatibility is not yet verified
+- Recognition depends on handwriting quality.
+- Multi-word recognition requires further improvement.
+- The handwritten evaluation dataset is small.
+- Paragraph segmentation assumes clear single-column text.
+- Learning history is stored within the browser session.
+- Personalized recommendations are rule-based.
+- Initial transformer loading may take additional time.
+- Educational effectiveness requires a controlled user study.
 
 ## Future Enhancements
 
-- Larger Tamil handwriting dataset
-- Improved multi-word recognition
-- Tamil grammar and contextual correction
-- Persistent student learning profiles
-- Teacher analytics dashboard
-- Mobile application
-- Optimized model inference
+- Larger and more diverse Tamil handwriting datasets
+- Improved sentence and paragraph recognition
+- Persistent learner profiles and progress storage
+- Tamil language-model-assisted decoding
+- Mobile-first handwriting practice
+- Handwriting stroke-quality assessment
+- Controlled educational effectiveness studies
+
+## References
+
+TrOCR: Transformer-based Optical Character Recognition
+with Pre-trained Models:
+
+https://arxiv.org/abs/2109.10282
+
+Indic TrOCR:
+
+https://github.com/iitb-research-code/indic-trocr
+
+Tamil pretrained TrOCR:
+
+https://huggingface.co/Artificial-Soul/meenakshi_tamil_trocr
+
+## Licensing
+
+Third-party models, datasets, fonts and dependencies
+remain subject to their respective licenses.
+
+Public redistribution requires verification of the
+applicable model and dataset license terms.
 
 ## Developer
 
-Bavana P G
+**Bavana P G**
 
 B.Tech Information Technology
 
-Sri Sairam Engineering College
+Sri Sairam Engineering College, Chennai
 
-AI & ML Internship Project
+Developed as an AI and Machine Learning
+internship project.
 
-## Project Status
+---
 
-Experimental AI/ML research and educational prototype.
-
-Version: 1.0
+**EzhuthuAI - Preserving Tamil through Artificial Intelligence**

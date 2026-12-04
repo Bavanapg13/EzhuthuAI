@@ -17,3 +17,4 @@ opencv-python-headless==5.1.0.95
 fpdf2==2.9.0
 uharfbuzz==0.57.0
 fonttools==4.68.0
+altair==6.3.0

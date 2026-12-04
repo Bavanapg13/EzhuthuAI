@@ -97,7 +97,7 @@ class EzhuthuPDF(FPDF):
 
         self.cell(
             145, 6,
-            "EzhuthuAI v1.1 | Tamil Learning Assistant"
+            "EzhuthuAI v1.2 | Tamil Learning Assistant"
         )
 
         self.cell(
@@ -762,16 +762,20 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
+
 def add_progress_chart(pdf, scores):
+
+    attempts = list(range(1, len(scores) + 1))
 
     fig, ax = plt.subplots(figsize=(8, 3.2))
 
     ax.plot(
-        range(1, len(scores) + 1),
+        attempts,
         scores,
         color="#0D9488",
         marker="o",
-        linewidth=2
+        markersize=7,
+        linewidth=2.5
     )
 
     ax.axhline(
@@ -781,12 +785,39 @@ def add_progress_chart(pdf, scores):
         label="Practice target (90%)"
     )
 
-    ax.set_ylim(0, 105)
+    ax.set_ylim(-5, 110)
+
+    ax.set_yticks([0, 25, 50, 75, 100])
+
+    ax.set_xlim(0.5, len(scores) + 0.5)
+
+    from matplotlib.ticker import MaxNLocator
+
+    ax.xaxis.set_major_locator(
+        MaxNLocator(integer=True)
+    )
+
+    if len(scores) <= 15:
+
+        ax.set_xticks(attempts)
+
+        for attempt, score in zip(attempts, scores):
+
+            ax.annotate(
+                f"{score:.1f}%",
+                (attempt, score),
+                xytext=(0, 10),
+                textcoords="offset points",
+                ha="center",
+                fontsize=9
+            )
+
     ax.set_xlabel("Practice attempt")
     ax.set_ylabel("Accuracy (%)")
     ax.set_title("Learning accuracy trend")
+
     ax.grid(alpha=0.2)
-    ax.legend()
+    ax.legend(loc="lower right")
 
     fig.tight_layout()
 
@@ -802,9 +833,10 @@ def add_progress_chart(pdf, scores):
     plt.close(fig)
     buffer.seek(0)
 
-    pdf.ensure_space(90)
+    pdf.ensure_space(85)
     pdf.image(buffer, w=pdf.epw)
     pdf.ln(5)
+
 
 
 # ----------------------------------------------------------
@@ -969,6 +1001,7 @@ def generate_progress_pdf(history):
     pdf.heading("Paragraph practice")
 
     for paragraph in plan["paragraphs"]:
+        pdf.ensure_space(45)
         pdf.paragraph(paragraph, size=13)
 
     pdf.paragraph(
@@ -976,7 +1009,7 @@ def generate_progress_pdf(history):
         f"{plan['paragraph_repetitions']} times."
     )
 
-    pdf.add_page()
+    pdf.ensure_space(35)
 
     pdf.heading("05. Seven-day improvement plan")
 
@@ -1107,6 +1140,22 @@ def generate_analytics_pdf(comparison):
         )
 
         for column, value in row.items():
+
+            from numbers import Real
+
+            if isinstance(value, Real):
+
+                if "(%)" in str(column):
+                    value = f"{value:.2f}%"
+
+                elif "(s)" in str(column):
+                    value = f"{value:.2f} s"
+
+                elif float(value).is_integer():
+                    value = str(int(value))
+
+                else:
+                    value = f"{value:.2f}"
 
             pdf.paragraph(
                 f"{column}: {value}",
