@@ -1,0 +1,18 @@
+{
+    "total_samples": 8,
+    "standard_accuracy_percent": 75.0,
+    "standard_cer_percent": 2.8169014084507045,
+    "space_independent_accuracy_percent": 100.0,
+    "space_independent_cer_percent": 0.0,
+    "spacing_only_errors": 2,
+    "character_or_mixed_errors": 0,
+    "expected_boundaries": 3,
+    "predicted_boundaries": 1,
+    "correct_boundaries": 1,
+    "missing_boundaries": 2,
+    "extra_boundaries": 0,
+    "space_precision_percent": 100.0,
+    "space_recall_percent": 33.33333333333333,
+    "space_f1_percent": 50.0,
+    "excluded_boundary_samples": 0
+}

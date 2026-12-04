@@ -1,0 +1,11 @@
+﻿Filename,Actual,Notebook prediction,Standalone prediction,Reproducibility,Recognition result,Inference time (s)
+test_01.jpg,அன்பு,அன்பு,அன்பு,MATCH,CORRECT,2.5142
+test_02.jpg,அறிவு,அறிவு,அறிவு,MATCH,CORRECT,0.2424
+test_03.jpg,இயற்கை,வயற்கை,வயற்கை,MATCH,INCORRECT,0.2868
+test_04.jpg,மகிழ்ச்சி,மகிச்ச்சி,மகிச்ச்சி,MATCH,INCORRECT,0.3524
+test_05.jpg,வாழ்க்கை,வாழ்க்கை,வாழ்க்கை,MATCH,CORRECT,0.4809
+test_06.jpg,புத்தகம்,புத்தகம்,புத்தகம்,MATCH,CORRECT,0.1708
+test_07.jpg,பள்ளிக்கூடம்,ளிக்கூடம்,ளிக்கூடம்,MATCH,INCORRECT,0.2419
+test_08.jpg,தொழில்நுட்பம்,தொழில்துட்பம்,தொழில்துட்பம்,MATCH,INCORRECT,0.2228
+test_09.jpg,தன்னம்பிக்கை,னம்பிக்கை,னம்பிக்கை,MATCH,INCORRECT,0.2721
+test_10.jpg,செயற்கை நுண்ணறிவு,சபர்கைதுண்ணறிவு,சபர்கைதுண்ணறிவு,MATCH,INCORRECT,0.4714

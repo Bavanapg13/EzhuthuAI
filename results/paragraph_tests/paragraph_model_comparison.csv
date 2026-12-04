@@ -1,0 +1,3 @@
+Model,Total Lines,Correct Lines,Line Accuracy (%),CER (%),WER (%),Exact Paragraph Match
+CRNN,3,2,66.67,3.39,14.29,False
+TROCR,3,1,33.33,6.78,57.14,False

@@ -1,0 +1,82 @@
+[
+    {
+        "filename": "test_01.jpg",
+        "recognized_text": "அன்பு",
+        "inference_time_seconds": 5.518429714999911,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_02.jpg",
+        "recognized_text": "அறிவு",
+        "inference_time_seconds": 0.18371468299983462,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_03.jpg",
+        "recognized_text": "இயற்கை",
+        "inference_time_seconds": 0.1913768980000441,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_04.jpg",
+        "recognized_text": "மகிழ்ச்சி",
+        "inference_time_seconds": 0.286985267999853,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_05.jpg",
+        "recognized_text": "வாழ்க்கை",
+        "inference_time_seconds": 0.22806322900009945,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_06.jpg",
+        "recognized_text": "புத்தகம்",
+        "inference_time_seconds": 0.23600980400010485,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_07.jpg",
+        "recognized_text": "பள்ளிக்கூடம்",
+        "inference_time_seconds": 0.34098444400001426,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_08.jpg",
+        "recognized_text": "தொழில்நுட்பம்",
+        "inference_time_seconds": 0.34557838699993226,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_09.jpg",
+        "recognized_text": "தன்னம்பிக்கை",
+        "inference_time_seconds": 0.3862272149999626,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    },
+    {
+        "filename": "test_10.jpg",
+        "recognized_text": "செயற்கை நுண்ணையிவு",
+        "inference_time_seconds": 0.5810943730000417,
+        "space_bias": 0.0,
+        "device": "cuda",
+        "status": "non_empty_prediction"
+    }
+]

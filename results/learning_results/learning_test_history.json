@@ -1,0 +1,187 @@
+[
+    {
+        "reference": "அன்பு",
+        "transcription": "அன்பு",
+        "accuracy": 100.0,
+        "grapheme_error_rate": 0.0,
+        "total_characters": 3,
+        "total_errors": 0,
+        "errors": [],
+        "categories": {},
+        "recommendations": [
+            "அன்பு",
+            "கல்வி",
+            "அறிவு",
+            "முயற்சி",
+            "வெற்றி"
+        ],
+        "feedback": [
+            "Excellent! Your confirmed transcription matches the reference."
+        ],
+        "timestamp": "2026-12-04T16:14:39"
+    },
+    {
+        "reference": "அறிவு",
+        "transcription": "அறிவு",
+        "accuracy": 100.0,
+        "grapheme_error_rate": 0.0,
+        "total_characters": 3,
+        "total_errors": 0,
+        "errors": [],
+        "categories": {},
+        "recommendations": [
+            "அன்பு",
+            "கல்வி",
+            "அறிவு",
+            "முயற்சி",
+            "வெற்றி"
+        ],
+        "feedback": [
+            "Excellent! Your confirmed transcription matches the reference."
+        ],
+        "timestamp": "2026-12-04T16:14:52"
+    },
+    {
+        "reference": "இயற்கை",
+        "transcription": "இயற்கை",
+        "accuracy": 100.0,
+        "grapheme_error_rate": 0.0,
+        "total_characters": 4,
+        "total_errors": 0,
+        "errors": [],
+        "categories": {},
+        "recommendations": [
+            "அன்பு",
+            "கல்வி",
+            "அறிவு",
+            "முயற்சி",
+            "வெற்றி"
+        ],
+        "feedback": [
+            "Excellent! Your confirmed transcription matches the reference."
+        ],
+        "timestamp": "2026-12-04T16:15:06"
+    },
+    {
+        "reference": "தமிழ்",
+        "transcription": "தமில்",
+        "accuracy": 66.67,
+        "grapheme_error_rate": 33.33,
+        "total_characters": 3,
+        "total_errors": 1,
+        "errors": [
+            {
+                "type": "Substitution",
+                "expected": "ழ்",
+                "observed": "ல்",
+                "category": "Similar Tamil letters"
+            }
+        ],
+        "categories": {
+            "Similar Tamil letters": 1
+        },
+        "recommendations": [
+            "தமிழ்",
+            "மழை",
+            "வாழ்க்கை",
+            "அழகு",
+            "விழா"
+        ],
+        "feedback": [
+            "Practise shorter words and repeat the difficult letters.",
+            "Practise distinguishing similar Tamil letters such as ல, ள, ழ and ர, ற."
+        ],
+        "timestamp": "2026-12-04T16:15:06"
+    },
+    {
+        "reference": "மழை",
+        "transcription": "மலை",
+        "accuracy": 50.0,
+        "grapheme_error_rate": 50.0,
+        "total_characters": 2,
+        "total_errors": 1,
+        "errors": [
+            {
+                "type": "Substitution",
+                "expected": "ழை",
+                "observed": "லை",
+                "category": "Similar Tamil letters"
+            }
+        ],
+        "categories": {
+            "Similar Tamil letters": 1
+        },
+        "recommendations": [
+            "தமிழ்",
+            "மழை",
+            "வாழ்க்கை",
+            "அழகு",
+            "விழா"
+        ],
+        "feedback": [
+            "Practise shorter words and repeat the difficult letters.",
+            "Practise distinguishing similar Tamil letters such as ல, ள, ழ and ர, ற."
+        ],
+        "timestamp": "2026-12-04T16:15:06"
+    },
+    {
+        "reference": "தமிழ் மொழி",
+        "transcription": "தமிழ்மொழி",
+        "accuracy": 83.33,
+        "grapheme_error_rate": 16.67,
+        "total_characters": 6,
+        "total_errors": 1,
+        "errors": [
+            {
+                "type": "Missing",
+                "expected": " ",
+                "observed": "",
+                "category": "Word spacing"
+            }
+        ],
+        "categories": {
+            "Word spacing": 1
+        },
+        "recommendations": [
+            "தமிழ் மொழி",
+            "இனிய காலை",
+            "நல்ல நண்பன்",
+            "அழகான உலகம்"
+        ],
+        "feedback": [
+            "Good progress. Focus on the highlighted differences.",
+            "Leave a consistent space between Tamil words."
+        ],
+        "timestamp": "2026-12-04T16:15:06"
+    },
+    {
+        "reference": "முயற்சி",
+        "transcription": "முயர்சி",
+        "accuracy": 75.0,
+        "grapheme_error_rate": 25.0,
+        "total_characters": 4,
+        "total_errors": 1,
+        "errors": [
+            {
+                "type": "Substitution",
+                "expected": "ற்",
+                "observed": "ர்",
+                "category": "Similar Tamil letters"
+            }
+        ],
+        "categories": {
+            "Similar Tamil letters": 1
+        },
+        "recommendations": [
+            "முயற்சி",
+            "வெற்றி",
+            "அறிவு",
+            "காற்று"
+        ],
+        "feedback": [
+            "Practise shorter words and repeat the difficult letters.",
+            "Practise distinguishing similar Tamil letters such as ல, ள, ழ and ர, ற."
+        ],
+        "timestamp": "2026-12-04T16:15:06"
+    }
+]

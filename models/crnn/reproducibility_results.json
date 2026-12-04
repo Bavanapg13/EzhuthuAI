@@ -1,0 +1,11 @@
+{
+    "model": "CRNN-BiLSTM",
+    "independent_execution": "PASSED",
+    "model_reload": "PASSED",
+    "total_samples": 10,
+    "matching_predictions": 10,
+    "mismatched_predictions": 0,
+    "reproducibility_percent": 100.0,
+    "recognition_accuracy_percent": 40.0,
+    "status": "PASSED"
+}

@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "CRNN",
+        "Total Lines": 3,
+        "Correct Lines": 2,
+        "Line Accuracy (%)": 66.67,
+        "CER (%)": 3.39,
+        "WER (%)": 14.29,
+        "Exact Paragraph Match": false
+    },
+    {
+        "Model": "TROCR",
+        "Total Lines": 3,
+        "Correct Lines": 1,
+        "Line Accuracy (%)": 33.33,
+        "CER (%)": 6.78,
+        "WER (%)": 57.14,
+        "Exact Paragraph Match": false
+    }
+]

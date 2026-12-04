@@ -1,0 +1,22 @@
+{
+    "model_name": "EzhuthuAI Fine-Tuned TrOCR",
+    "base_model": "Artificial-Soul/meenakshi_tamil_trocr",
+    "base_revision": "62a1e4195956bab2ce44a49b85e3af555f9ed62a",
+    "best_epoch": 3,
+    "space_bias": 0.0,
+    "space_token_id": 75,
+    "vocabulary_size": 76,
+    "maximum_sequence_length": 64,
+    "num_beams": 5,
+    "early_stopping": true,
+    "image_size": [
+        384,
+        384
+    ],
+    "image_mode": "RGB",
+    "preprocessing": "Direct bilinear resize",
+    "normalization": "Unicode NFC",
+    "selection_dataset": "128 balanced mixed-domain validation samples",
+    "selection_policy": "Preserve single-word accuracy and non-space recognition while minimizing CER and WER",
+    "full_validation_fallback_used": false
+}

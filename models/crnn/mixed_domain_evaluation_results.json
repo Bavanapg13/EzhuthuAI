@@ -1,0 +1,27 @@
+{
+    "project": "EzhuthuAI",
+    "model": "CRNN-BiLSTM",
+    "training_strategy": "Mixed-domain training",
+    "evaluation_split": "validation",
+    "training_samples": 8192,
+    "validation_samples": 1280,
+    "correct_predictions": 775,
+    "incorrect_predictions": 505,
+    "exact_match_accuracy": 60.5469,
+    "character_error_rate": 5.0145,
+    "word_error_rate": 22.6354,
+    "empty_predictions": 0,
+    "empty_prediction_rate": 0.0,
+    "evaluation_time_seconds": 14.3499,
+    "metric_unit": "percentage",
+    "text_encoding": "original visual-order encoding",
+    "cer_unit": "Unicode code points",
+    "input_shape": [
+        48,
+        1152,
+        1
+    ],
+    "output_classes": 158,
+    "total_parameters": 410014,
+    "evaluation_date": "2026-12-02T16:20:07.500470"
+}

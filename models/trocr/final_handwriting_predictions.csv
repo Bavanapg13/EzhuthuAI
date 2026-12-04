@@ -1,0 +1,11 @@
+﻿Filename,Ground Truth,Prediction,Correct,Sample Type,CER (%),WER (%),Inference Time (s)
+test_01.jpg,அன்பு,அன்பு,True,Single-word,0.0,0.0,0.1622799379999833
+test_02.jpg,அறிவு,அறிவு,True,Single-word,0.0,0.0,0.14710564500001055
+test_03.jpg,இயற்கை,இயற்கை,True,Single-word,0.0,0.0,0.17729671999995844
+test_04.jpg,மகிழ்ச்சி,மகிழ்ச்சி,True,Single-word,0.0,0.0,0.3205560389999391
+test_05.jpg,வாழ்க்கை,வாழ்க்கை,True,Single-word,0.0,0.0,0.26038179399984074
+test_06.jpg,புத்தகம்,புத்தகம்,True,Single-word,0.0,0.0,0.33403197600000567
+test_07.jpg,பள்ளிக்கூடம்,பள்ளிக்கூடம்,True,Single-word,0.0,0.0,0.33237587400003576
+test_08.jpg,தொழில்நுட்பம்,தொழில்நுட்பம்,True,Single-word,0.0,0.0,0.3222675850001906
+test_09.jpg,தன்னம்பிக்கை,தன்னம்பிக்கை,True,Single-word,0.0,0.0,0.3241604710001411
+test_10.jpg,செயற்கை நுண்ணறிவு,செயற்கை நுண்ணையிவு,False,Multi-word,11.76470588235294,50.0,0.40886129799991977

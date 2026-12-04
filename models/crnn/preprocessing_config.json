@@ -1,0 +1,37 @@
+{
+    "version": "v1",
+    "selection": "Original preprocessing",
+    "image_height": 48,
+    "image_width": 1152,
+    "channels": 1,
+    "target_text_height": 44,
+    "left_padding": 4,
+    "right_padding": 4,
+    "thresholding": "Otsu",
+    "background": "Black",
+    "foreground": "White",
+    "normalization": "Divide by 255",
+    "preserve_aspect_ratio": true,
+    "ctc_strategy": "Original estimated length",
+    "maximum_ctc_length": 288,
+    "unicode_correction": true,
+    "development_test_results": {
+        "samples": 8,
+        "correct": 7,
+        "accuracy_percent": 87.5,
+        "cer_percent": 11.27,
+        "wer_percent": 27.27
+    },
+    "rejected_pipeline": {
+        "version": "v2",
+        "accuracy_percent": 75.0,
+        "reason": "Lower recognition performance"
+    },
+    "limitations": [
+        "Sensitive to image edge artifacts",
+        "Long sentence recognition errors",
+        "Word spacing errors",
+        "Exact training preprocessing not fully verified",
+        "Fresh independent testing required"
+    ]
+}

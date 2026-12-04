@@ -1,0 +1,64 @@
+{
+    "project": "EzhuthuAI",
+    "model_name": "Meenakshi TrOCR",
+    "model_id": "Artificial-Soul/meenakshi_tamil_trocr",
+    "model_revision": "62a1e4195956bab2ce44a49b85e3af555f9ed62a",
+    "model_status": "Pretrained - Before Fine-tuning",
+    "evaluation_date": "2026-12-03T09:10:48.035775+00:00",
+    "architecture": {
+        "encoder": "Vision Transformer",
+        "decoder": "TrOCR",
+        "encoder_layers": 24,
+        "decoder_layers": 12,
+        "total_parameters": 506831872,
+        "vocabulary_size": 75,
+        "image_size": [
+            384,
+            384
+        ]
+    },
+    "evaluation": {
+        "dataset": "final_handwriting_tests",
+        "total_samples": 10,
+        "correct_predictions": 9,
+        "incorrect_predictions": 1,
+        "exact_match_accuracy": 90.0,
+        "cer_percent": 3.1578947368421053,
+        "wer_percent": 18.181818181818183,
+        "empty_predictions": 0,
+        "empty_prediction_rate": 0.0,
+        "average_inference_time_seconds": 0.26276589070000683,
+        "total_evaluation_time_seconds": 7.509184146999928
+    },
+    "generation_config": {
+        "max_length": 48,
+        "num_beams": 5,
+        "early_stopping": true
+    },
+    "hardware": {
+        "gpu": "Tesla T4",
+        "precision": "torch.float16"
+    },
+    "limitations": [
+        "Small handwriting test dataset",
+        "Original tokenizer does not support spaces",
+        "Only one multi-word evaluation sample",
+        "No fine-tuning performed"
+    ],
+    "sample_type_metrics": {
+        "Multi-word": {
+            "samples": 1,
+            "correct": 0,
+            "accuracy": 0.0,
+            "cer_percent": 17.647058823529413,
+            "wer_percent": 100.0
+        },
+        "Single-word": {
+            "samples": 9,
+            "correct": 9,
+            "accuracy": 100.0,
+            "cer_percent": 0.0,
+            "wer_percent": 0.0
+        }
+    }
+}

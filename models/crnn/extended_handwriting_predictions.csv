@@ -1,0 +1,11 @@
+﻿Filename,Actual,Predicted,Character errors,Word errors,Inference time (s),Result
+test_01.jpg,அன்பு,அன்பு,0,0,0.3748,CORRECT
+test_02.jpg,அறிவு,அறிவு,0,0,0.2213,CORRECT
+test_03.jpg,இயற்கை,வயற்கை,1,1,0.3274,INCORRECT
+test_04.jpg,மகிழ்ச்சி,மகிச்ச்சி,1,1,0.3457,INCORRECT
+test_05.jpg,வாழ்க்கை,வாழ்க்கை,0,0,0.3258,CORRECT
+test_06.jpg,புத்தகம்,புத்தகம்,0,0,0.2969,CORRECT
+test_07.jpg,பள்ளிக்கூடம்,ளிக்கூடம்,3,1,0.4906,INCORRECT
+test_08.jpg,தொழில்நுட்பம்,தொழில்துட்பம்,1,1,0.6675,INCORRECT
+test_09.jpg,தன்னம்பிக்கை,னம்பிக்கை,3,1,0.3905,INCORRECT
+test_10.jpg,செயற்கை நுண்ணறிவு,சபர்கைதுண்ணறிவு,5,2,0.6228,INCORRECT

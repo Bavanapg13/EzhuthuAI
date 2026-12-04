@@ -1,0 +1,4 @@
+﻿Filename,Reference,OCR Prediction,OCR Correct,Confirmed Transcription,Practice Accuracy (%),Writing Errors
+test_01.jpg,அன்பு,அன்பு,True,அன்பு,100.0,0
+test_02.jpg,அறிவு,அறிவு,True,அறிவு,100.0,0
+test_03.jpg,இயற்கை,இயற்கை,True,இயற்கை,100.0,0

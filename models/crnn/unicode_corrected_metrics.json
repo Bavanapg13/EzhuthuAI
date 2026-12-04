@@ -1,0 +1,10 @@
+{
+    "model": "CRNN-BiLSTM",
+    "validation_samples": 1280,
+    "correct_predictions": 775,
+    "exact_match_accuracy": 60.546875,
+    "character_error_rate": 5.420164274754039,
+    "word_error_rate": 22.63537906137184,
+    "unicode_correction": "Visual order to logical order",
+    "cer_unit": "Unicode code points"
+}

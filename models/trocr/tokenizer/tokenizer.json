@@ -1,0 +1,171 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "</s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 75,
+      "content": " ",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": false
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Split",
+    "pattern": {
+      "Regex": ""
+    },
+    "behavior": "Isolated",
+    "invert": false
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {}
+  },
+  "decoder": {
+    "type": "Fuse"
+  },
+  "model": {
+    "type": "WordLevel",
+    "vocab": {
+      "<pad>": 0,
+      "<s>": 1,
+      "</s>": 2,
+      "<unk>": 3,
+      "-": 4,
+      "ஃ": 5,
+      "அ": 6,
+      "ஆ": 7,
+      "இ": 8,
+      "ஈ": 9,
+      "உ": 10,
+      "ஊ": 11,
+      "எ": 12,
+      "ஏ": 13,
+      "ஐ": 14,
+      "ஒ": 15,
+      "ஓ": 16,
+      "ஔ": 17,
+      "க": 18,
+      "ங": 19,
+      "ச": 20,
+      "ஜ": 21,
+      "ஞ": 22,
+      "ட": 23,
+      "ண": 24,
+      "த": 25,
+      "ந": 26,
+      "ன": 27,
+      "ப": 28,
+      "ம": 29,
+      "ய": 30,
+      "ர": 31,
+      "ற": 32,
+      "ல": 33,
+      "ள": 34,
+      "ழ": 35,
+      "வ": 36,
+      "ஶ": 37,
+      "ஷ": 38,
+      "ஸ": 39,
+      "ஹ": 40,
+      "ா": 41,
+      "ி": 42,
+      "ீ": 43,
+      "ு": 44,
+      "ூ": 45,
+      "ெ": 46,
+      "ே": 47,
+      "ை": 48,
+      "ொ": 49,
+      "ோ": 50,
+      "ௌ": 51,
+      "்": 52,
+      "ௐ": 53,
+      "௦": 54,
+      "௧": 55,
+      "௨": 56,
+      "௩": 57,
+      "௪": 58,
+      "௫": 59,
+      "௬": 60,
+      "௭": 61,
+      "௮": 62,
+      "௯": 63,
+      "௰": 64,
+      "௱": 65,
+      "௲": 66,
+      "௳": 67,
+      "௴": 68,
+      "௵": 69,
+      "௶": 70,
+      "௷": 71,
+      "௸": 72,
+      "௹": 73,
+      "௺": 74
+    },
+    "unk_token": "<unk>"
+  }
+}

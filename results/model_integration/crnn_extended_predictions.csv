@@ -1,0 +1,21 @@
+﻿Model,Filename,Ground Truth,Prediction,Correct,Sample Type,Test Group,CER (%),WER (%),Inference Time (s)
+CRNN-BiLSTM,test_01.jpg,அன்பு,அன்பு,True,Single-word,Existing Benchmark,0.0,0.0,5.6471
+CRNN-BiLSTM,test_02.jpg,அறிவு,அறிவு,True,Single-word,Existing Benchmark,0.0,0.0,0.1922
+CRNN-BiLSTM,test_03.jpg,இயற்கை,வயற்கை,False,Single-word,Existing Benchmark,16.666666666666664,100.0,0.3157
+CRNN-BiLSTM,test_04.jpg,மகிழ்ச்சி,மகிச்ச்சி,False,Single-word,Existing Benchmark,11.11111111111111,100.0,0.159
+CRNN-BiLSTM,test_05.jpg,வாழ்க்கை,வாழ்க்கை,True,Single-word,Existing Benchmark,0.0,0.0,0.1631
+CRNN-BiLSTM,test_06.jpg,புத்தகம்,புத்தகம்,True,Single-word,Existing Benchmark,0.0,0.0,0.2085
+CRNN-BiLSTM,test_07.jpg,பள்ளிக்கூடம்,ளிக்கூடம்,False,Single-word,Existing Benchmark,25.0,100.0,0.2732
+CRNN-BiLSTM,test_08.jpg,தொழில்நுட்பம்,தொழில்துட்பம்,False,Single-word,Existing Benchmark,7.6923076923076925,100.0,0.1967
+CRNN-BiLSTM,test_09.jpg,தன்னம்பிக்கை,னம்பிக்கை,False,Single-word,Existing Benchmark,25.0,100.0,0.1727
+CRNN-BiLSTM,test_10.jpg,செயற்கை நுண்ணறிவு,சபர்கைதுண்ணறிவு,False,Multi-word,Existing Benchmark,29.411764705882355,100.0,0.2302
+CRNN-BiLSTM,test_11.jpg,தமிழ் இலக்கியம்,தமிச் இலக்கியம்,False,Multi-word,Fresh Benchmark,6.666666666666667,50.0,0.181
+CRNN-BiLSTM,test_12.jpg,இனிய காலை,இனிய காலை,True,Multi-word,Fresh Benchmark,0.0,0.0,0.2506
+CRNN-BiLSTM,test_13.jpg,நல்ல நண்பன்,நல்ல கண்பன்,False,Multi-word,Fresh Benchmark,9.090909090909092,50.0,0.2818
+CRNN-BiLSTM,test_14.jpg,அழகான உலகம்,அழகான உலகம்,True,Multi-word,Fresh Benchmark,0.0,0.0,0.4669
+CRNN-BiLSTM,test_15.jpg,கல்வியே செல்வம்,கல்வியே செல்வம்,True,Multi-word,Fresh Benchmark,0.0,0.0,0.4104
+CRNN-BiLSTM,test_16.jpg,நான் பள்ளிக்குச் செல்கிறேன்,தான்பள்ளிக்சே் ணெ்கதன்,False,Multi-word,Fresh Benchmark,37.03703703703704,100.0,0.3165
+CRNN-BiLSTM,test_17.jpg,முயற்சி திருவினையாக்கும்,டிபசி திருைனைடல்,False,Multi-word,Fresh Benchmark,58.333333333333336,100.0,0.4066
+CRNN-BiLSTM,test_18.jpg,தமிழ் எனக்கு மிகவும் பிடிக்கும்,பழ எக்குமகவும்பிழக்கும்,False,Multi-word,Fresh Benchmark,32.25806451612903,100.0,0.4329
+CRNN-BiLSTM,test_19.jpg,உழைப்பே உயர்வுக்கு வழி,உழைப்பே உர்வுக்குவசி,False,Multi-word,Fresh Benchmark,13.636363636363635,66.66666666666666,0.3327
+CRNN-BiLSTM,test_20.jpg,அறிவே மனிதனின் மிகப்பெரிய செல்வம்,அழவே மகிதனின்கெபலரியணீ,False,Multi-word,Fresh Benchmark,51.515151515151516,100.0,0.486

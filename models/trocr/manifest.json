@@ -1,0 +1,127 @@
+{
+    "package": "EzhuthuAI TrOCR v1.0",
+    "file_count": 24,
+    "files": [
+        {
+            "file": "README.md",
+            "size_bytes": 1510,
+            "sha256": "558bbdeabbef9190909e8036bdbe56678303ddd178c3fa980975e8938670e4da"
+        },
+        {
+            "file": "broader_space_bias_summary.csv",
+            "size_bytes": 839,
+            "sha256": "5b0fb616b191910bfff42d3e499eacaf68d2b151b2434faab0f3010e8bf09b7a"
+        },
+        {
+            "file": "development_spacing_analysis.json",
+            "size_bytes": 567,
+            "sha256": "ec446dd680d45fe50f198db76c9bc24805e66e054e1f141f0551ad30970e5958"
+        },
+        {
+            "file": "final_full_validation_metrics.json",
+            "size_bytes": 636,
+            "sha256": "8596b0c8b3078d1984eac81884cf926e7bfda9ba993fcbd124639d8a1485876b"
+        },
+        {
+            "file": "final_handwriting_metrics.json",
+            "size_bytes": 644,
+            "sha256": "6925696f1af1561c73b6af071f667f0d67fe2517c1b558f668b30177dcfbceee"
+        },
+        {
+            "file": "final_handwriting_predictions.csv",
+            "size_bytes": 1261,
+            "sha256": "7e0b0270b3797972583a1800d6da871974737b1929885220b8e0bb7471407ca1"
+        },
+        {
+            "file": "formal_training_history.csv",
+            "size_bytes": 976,
+            "sha256": "40c502192087c2123f4dd6513b25bcc4838491451bdb0b7098fb46299220bb18"
+        },
+        {
+            "file": "formal_training_summary.json",
+            "size_bytes": 1042,
+            "sha256": "eef1547da5f94906e29ba34a92d5655333e42c8740f49f7e0b8e67b6681c6f49"
+        },
+        {
+            "file": "image_processor/preprocessor_config.json",
+            "size_bytes": 325,
+            "sha256": "482487ee5a54f49ff5884e7cffc5af08bfde23083c80d60106122b0d4502c1e6"
+        },
+        {
+            "file": "inference_config.json",
+            "size_bytes": 743,
+            "sha256": "66a25b1fb2d45c7402d34bd3c98d2ae5306cd9d1685f3a9b13bcf7c8f0d95089"
+        },
+        {
+            "file": "model_architecture.json",
+            "size_bytes": 468,
+            "sha256": "550de3486c24cbb59c0bdc980a9a6f64a466b1e6bfb49304e0be595acbcfea8a"
+        },
+        {
+            "file": "pretrained_meenakshi_metrics.json",
+            "size_bytes": 1912,
+            "sha256": "80bc2c42c1cc444af3c961aa3b9c406a232e02f581d6a1247aa839b561375b08"
+        },
+        {
+            "file": "requirements.txt",
+            "size_bytes": 131,
+            "sha256": "aff30baf8724fa74350c334d88c0c6a1c3e9c70a00943f1f85a8e139f12944cd"
+        },
+        {
+            "file": "runtime_recovery_report.json",
+            "size_bytes": 437,
+            "sha256": "d5ad95546b77a8ec37ad24ba241f7bd69e531b5dd83d64ba9e440d59205ddc85"
+        },
+        {
+            "file": "space_bias_experiment_summary.csv",
+            "size_bytes": 1110,
+            "sha256": "c1392d0ff03e1e79bff796598cd15f8128f006507b76664f396aca067dfd651f"
+        },
+        {
+            "file": "standalone_predictions.json",
+            "size_bytes": 2561,
+            "sha256": "4f591dbbb9f8b0de34246e80d837e6f72b698b6c765e077a2ac63f5926dbb092"
+        },
+        {
+            "file": "standalone_reproducibility.csv",
+            "size_bytes": 822,
+            "sha256": "db3e741465e03a2f8357d336bb6ee01ef1f87961e30fffbe967fd8977c33aa6a"
+        },
+        {
+            "file": "standalone_verification.json",
+            "size_bytes": 155,
+            "sha256": "57965f615dabeb9e897d0315dbbd7a988c44fbb312221ee05f552c4bc9d4fe0e"
+        },
+        {
+            "file": "three_model_comparison.csv",
+            "size_bytes": 345,
+            "sha256": "8f0becdcbd1bb6f35b169aba56681e1b5ac4100f359df17bc85bf14d18f2d867"
+        },
+        {
+            "file": "tokenizer/tokenizer.json",
+            "size_bytes": 2929,
+            "sha256": "084b1c212cfd845969fc0345a2e9b8da840b726dfe4c76fd13d742a6890cca07"
+        },
+        {
+            "file": "tokenizer/tokenizer_config.json",
+            "size_bytes": 309,
+            "sha256": "33f69f1f47ee2b46c8dfe3292f6c26eeff83ee06b48ccfe4b581875fd839f88d"
+        },
+        {
+            "file": "trained_weights.pt",
+            "size_bytes": 67508609,
+            "sha256": "0a6380358d047000b310369574a78c649dfa968e295b63b12c493ca906b55b82"
+        },
+        {
+            "file": "trocr_inference.py",
+            "size_bytes": 7344,
+            "sha256": "c9a12855fd354972e14dd11d85b64e86b9f1272c84ddf2fd9ae26b4107d4bdbb"
+        },
+        {
+            "file": "verify_package.py",
+            "size_bytes": 830,
+            "sha256": "21ad25601cc33877fd633f085a639b03fe32f708953f1ca2ca1cf878df580b42"
+        }
+    ],
+    "standalone_reproducibility": 100.0
+}

@@ -1,0 +1,64 @@
+{
+    "project": "EzhuthuAI",
+    "model": "CRNN-BiLSTM",
+    "evaluation_type": "Independent unseen handwriting",
+    "total_samples": 8,
+    "correct_predictions": 7,
+    "incorrect_predictions": 1,
+    "accuracy": 87.5,
+    "cer": 11.2676,
+    "wer": 27.2727,
+    "empty_predictions": 0,
+    "empty_rate": 0.0,
+    "inference_time_seconds": 1.7893,
+    "predictions": [
+        {
+            "filename": "test_01",
+            "actual": "தமிழ்",
+            "predicted": "தமிழ்",
+            "correct": true
+        },
+        {
+            "filename": "test_02",
+            "actual": "கல்வி",
+            "predicted": "கல்வி",
+            "correct": true
+        },
+        {
+            "filename": "test_03",
+            "actual": "வணக்கம்",
+            "predicted": "வணக்கம்",
+            "correct": true
+        },
+        {
+            "filename": "test_04",
+            "actual": "முயற்சி",
+            "predicted": "முயற்சி",
+            "correct": true
+        },
+        {
+            "filename": "test_05",
+            "actual": "வெற்றி",
+            "predicted": "வெற்றி",
+            "correct": true
+        },
+        {
+            "filename": "test_06",
+            "actual": "நம்பிக்கை",
+            "predicted": "நம்பிக்கை",
+            "correct": true
+        },
+        {
+            "filename": "test_07",
+            "actual": "தமிழ் மொழி",
+            "predicted": "தமிழ் மொழி",
+            "correct": true
+        },
+        {
+            "filename": "test_08",
+            "actual": "நான் தமிழ் படிக்கிறேன்",
+            "predicted": "நான்தமிழ்பழக்கிதவு",
+            "correct": false
+        }
+    ]
+}

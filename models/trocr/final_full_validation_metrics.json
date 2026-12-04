@@ -1,0 +1,20 @@
+{
+    "Samples": 1280,
+    "Correct": 782,
+    "Accuracy (%)": 61.09375,
+    "CER (%)": 12.383789150645365,
+    "WER (%)": 33.321299638989174,
+    "Space-independent CER (%)": 11.89278111089607,
+    "Single-word Accuracy (%)": 90.4296875,
+    "Multi-word Accuracy (%)": 41.53645833333333,
+    "Space Precision (%)": 98.56,
+    "Space Recall (%)": 97.62282091917591,
+    "Space F1 (%)": 98.0891719745223,
+    "Missing Boundaries": 15,
+    "Extra Boundaries": 9,
+    "Excluded Boundary Samples": 436,
+    "Boundary Coverage (%)": 65.9375,
+    "Empty Predictions": 0,
+    "Average Inference (s)": 0.287192025828127,
+    "Space Bias": 0.0
+}

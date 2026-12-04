@@ -1,0 +1,11 @@
+﻿Filename,Notebook Prediction,Standalone Prediction,Match
+test_01.jpg,அன்பு,அன்பு,True
+test_02.jpg,அறிவு,அறிவு,True
+test_03.jpg,இயற்கை,இயற்கை,True
+test_04.jpg,மகிழ்ச்சி,மகிழ்ச்சி,True
+test_05.jpg,வாழ்க்கை,வாழ்க்கை,True
+test_06.jpg,புத்தகம்,புத்தகம்,True
+test_07.jpg,பள்ளிக்கூடம்,பள்ளிக்கூடம்,True
+test_08.jpg,தொழில்நுட்பம்,தொழில்நுட்பம்,True
+test_09.jpg,தன்னம்பிக்கை,தன்னம்பிக்கை,True
+test_10.jpg,செயற்கை நுண்ணையிவு,செயற்கை நுண்ணையிவு,True

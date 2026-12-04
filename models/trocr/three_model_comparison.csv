@@ -1,0 +1,4 @@
+Model,Samples,Correct,Accuracy (%),CER (%),WER (%),Source
+CRNN-BiLSTM,10,4,40.0,14.736842105263156,63.63636363636363,Previously recorded benchmark
+Pretrained Meenakshi TrOCR,10,9,90.0,3.1578947368421053,18.181818181818183,Previously recorded benchmark
+Fine-Tuned EzhuthuAI TrOCR,10,9,90.0,2.1052631578947367,9.090909090909092,Current evaluation

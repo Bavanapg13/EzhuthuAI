@@ -1,0 +1,107 @@
+{
+    "project": "EzhuthuAI",
+    "model_number": 1,
+    "model_name": "CRNN-BiLSTM",
+    "version": "1.0.0",
+    "implementation_status": "COMPLETED",
+    "model_status": "Experimental baseline",
+    "language": "Tamil",
+    "task": "Single-line handwritten text recognition",
+    "architecture": {
+        "feature_extractor": "CNN",
+        "sequence_model": "Bidirectional LSTM",
+        "decoder": "CTC greedy decoder",
+        "input_shape": [
+            48,
+            1152,
+            1
+        ],
+        "output_shape": [
+            288,
+            158
+        ],
+        "total_parameters": 410014,
+        "blank_id": 157,
+        "space_id": 156,
+        "padding_id": -1
+    },
+    "preprocessing": {
+        "version": "Original v1",
+        "image_height": 48,
+        "image_width": 1152,
+        "grayscale": true,
+        "thresholding": "Otsu",
+        "background": "Black",
+        "foreground": "White",
+        "target_text_height": 44,
+        "left_margin": 4,
+        "right_margin": 4,
+        "normalization": "pixel / 255.0"
+    },
+    "evaluation": {
+        "mixed_domain_validation": {
+            "samples": 1280,
+            "correct": 775,
+            "accuracy_percent": 60.55,
+            "unicode_corrected_cer_percent": 5.42,
+            "wer_percent": 22.64
+        },
+        "initial_handwriting_development_test": {
+            "samples": 8,
+            "correct": 7,
+            "accuracy_percent": 87.5,
+            "cer_percent": 11.27,
+            "wer_percent": 27.27
+        },
+        "extended_independent_handwriting_test": {
+            "model": "CRNN-BiLSTM",
+            "dataset": "Extended independent handwriting",
+            "preprocessing": "Original v1",
+            "total_samples": 10,
+            "correct_predictions": 4,
+            "incorrect_predictions": 6,
+            "accuracy_percent": 40.0,
+            "cer_percent": 14.7368,
+            "wer_percent": 63.6364,
+            "empty_predictions": 0,
+            "empty_rate_percent": 0.0,
+            "average_inference_seconds": 0.4063,
+            "total_evaluation_seconds": 4.0662,
+            "limitation": "Small independent dataset containing nine words and one phrase."
+        },
+        "reproducibility": {
+            "model": "CRNN-BiLSTM",
+            "independent_execution": "PASSED",
+            "model_reload": "PASSED",
+            "total_samples": 10,
+            "matching_predictions": 10,
+            "mismatched_predictions": 0,
+            "reproducibility_percent": 100.0,
+            "recognition_accuracy_percent": 40.0,
+            "status": "PASSED"
+        }
+    },
+    "limitations": [
+        "Recognition accuracy varies across handwriting styles.",
+        "Complex and longer Tamil words may be misrecognized.",
+        "Initial characters and spaces may be omitted.",
+        "Only single-line images are currently supported.",
+        "Unicode correction uses a visual-order heuristic.",
+        "CER is calculated using Unicode codepoints.",
+        "Extended independent evaluation contains only 10 samples.",
+        "Remaining 10 planned handwriting samples are pending.",
+        "Original training preprocessing is not fully verified.",
+        "Cross-platform dependency installation is not verified.",
+        "Not a production-grade OCR system."
+    ],
+    "verification": {
+        "model_integrity": "PASSED",
+        "standalone_execution": "PASSED",
+        "reproducibility": "PASSED",
+        "error_handling": "PASSED",
+        "model_sha256": "98130272b03421eccc7faba6feba8c55815c90c2a8932e10835e61ae4af6661d",
+        "missing_optional_supporting_files": []
+    },
+    "next_model": "TrOCR Transformer",
+    "finalized_at_utc": "2026-12-02T17:25:23.360962+00:00"
+}

@@ -1,0 +1,18 @@
+{
+    "restored_epoch": 3,
+    "validation_samples": 1280,
+    "single_word_samples": 512,
+    "multi_word_samples": 768,
+    "verification_biases": [
+        0.0,
+        1.5,
+        2.0
+    ],
+    "total_predictions": 24,
+    "reproduced_predictions": 24,
+    "reproducibility_percent": 100.0,
+    "missing_variables": [],
+    "retraining_performed": false,
+    "recovery_duration_seconds": 41.29412085400003,
+    "status": "PASSED"
+}

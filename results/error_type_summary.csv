@@ -1,0 +1,3 @@
+Model,Character Recognition Error,Correct,Extra Whitespace,Word Boundary Error
+CRNN-BiLSTM,13,7,0,0
+Fine-Tuned TrOCR,4,13,1,2

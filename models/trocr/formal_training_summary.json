@@ -1,0 +1,27 @@
+{
+    "model_id": "Artificial-Soul/meenakshi_tamil_trocr",
+    "model_revision": "62a1e4195956bab2ce44a49b85e3af555f9ed62a",
+    "epochs_requested": 3,
+    "epochs_completed": 3,
+    "training_samples": 8182,
+    "validation_samples": 1280,
+    "best_epoch": 3,
+    "best_validation_cer": 0.12383789150645365,
+    "best_validation_metrics": {
+        "validation_loss": 0.3372415040037088,
+        "accuracy": 0.6109375,
+        "cer": 0.12383789150645365,
+        "wer": 0.3332129963898917,
+        "empty_predictions": 0,
+        "single_word_accuracy": 0.904296875,
+        "single_word_cer": 0.012455516014234875,
+        "multi_word_accuracy": 0.4153645833333333,
+        "multi_word_cer": 0.15678362573099416,
+        "multi_word_wer": 0.38352524357838796
+    },
+    "total_optimizer_updates": 1532,
+    "total_skipped_updates": 4,
+    "total_duration_minutes": 41.01683724466667,
+    "best_checkpoint": "/content/drive/MyDrive/EzhuthuAI/trocr_model/checkpoints/best_trainable_weights.pt",
+    "status": "Formal fine-tuning completed"
+}

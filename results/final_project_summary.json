@@ -1,0 +1,63 @@
+{
+    "project_name": "EzhuthuAI",
+    "version": "1.0",
+    "description": "Tamil Handwriting Recognition and Personalized Learning System",
+    "author": "Bavana P G",
+    "institution": "Sri Sairam Engineering College",
+    "department": "Information Technology",
+    "models": [
+        "CRNN-BiLSTM with CTC",
+        "Fine-Tuned TrOCR Transformer"
+    ],
+    "handwriting_benchmark": {
+        "samples": 20,
+        "crnn_accuracy": 35.0,
+        "trocr_accuracy": 65.0,
+        "trocr_cer": 6.48,
+        "trocr_wer": 35.14
+    },
+    "paragraph_evaluation": {
+        "paragraphs": 1,
+        "expected_lines": 3,
+        "detected_lines": 3,
+        "crnn_accuracy": 66.67,
+        "crnn_cer": 3.39,
+        "crnn_wer": 14.29,
+        "trocr_accuracy": 33.33,
+        "trocr_cer": 6.78,
+        "trocr_wer": 57.14
+    },
+    "personalized_learning": {
+        "recognition_test_cases": 3,
+        "recognition_tests_passed": 3,
+        "simulated_error_cases": 4,
+        "error_tests_passed": 4,
+        "average_test_accuracy": 82.14,
+        "adaptive_learning": "Rule-based",
+        "progress_tracking": "Session-based"
+    },
+    "features": [
+        "Tamil handwriting recognition",
+        "Dual model comparison",
+        "Automatic deskewing",
+        "Adaptive ink extraction",
+        "Paragraph line segmentation",
+        "Tamil grapheme-level error analysis",
+        "Personalized exercise recommendations",
+        "Adaptive difficulty",
+        "Progress visualization",
+        "UTF-8 text export"
+    ],
+    "limitations": [
+        "Small real handwriting benchmark",
+        "Paragraph evaluation uses one real sample",
+        "Real black ink handwriting requires testing",
+        "OCR errors require user confirmation",
+        "Learning recommendations are rule-based",
+        "Educational effectiveness is not yet validated",
+        "Progress is session-based",
+        "TrOCR requires pretrained base model weights",
+        "Public deployment is not yet verified"
+    ],
+    "generated_at": "2026-12-04T16:18:11.013900+00:00"
+}

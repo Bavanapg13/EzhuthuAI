@@ -1,0 +1,47 @@
+{
+    "Combined Benchmark": {
+        "Samples": 20,
+        "Correct": 7,
+        "Accuracy (%)": 35.0,
+        "CER (%)": 23.890784982935152,
+        "WER (%)": 64.86486486486487,
+        "Empty Predictions": 0,
+        "Average Inference (s)": 0.55619
+    },
+    "Existing Benchmark": {
+        "Samples": 10,
+        "Correct": 4,
+        "Accuracy (%)": 40.0,
+        "CER (%)": 14.736842105263156,
+        "WER (%)": 63.63636363636363,
+        "Empty Predictions": 0,
+        "Average Inference (s)": 0.75584
+    },
+    "Fresh Benchmark": {
+        "Samples": 10,
+        "Correct": 3,
+        "Accuracy (%)": 30.0,
+        "CER (%)": 28.28282828282828,
+        "WER (%)": 65.38461538461539,
+        "Empty Predictions": 0,
+        "Average Inference (s)": 0.35653999999999997
+    },
+    "Single-word": {
+        "Samples": 9,
+        "Correct": 4,
+        "Accuracy (%)": 44.44444444444444,
+        "CER (%)": 11.538461538461538,
+        "WER (%)": 55.55555555555556,
+        "Empty Predictions": 0,
+        "Average Inference (s)": 0.8142444444444444
+    },
+    "Multi-word": {
+        "Samples": 11,
+        "Correct": 3,
+        "Accuracy (%)": 27.27272727272727,
+        "CER (%)": 28.37209302325581,
+        "WER (%)": 67.85714285714286,
+        "Empty Predictions": 0,
+        "Average Inference (s)": 0.3450545454545455
+    }
+}

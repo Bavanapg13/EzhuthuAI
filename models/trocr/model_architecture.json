@@ -1,0 +1,14 @@
+{
+    "architecture": "VisionEncoderDecoderModel",
+    "encoder": "Vision Transformer",
+    "decoder": "TrOCR Transformer Decoder",
+    "total_parameters": 506832896,
+    "fine_tuned_parameters": 16874496,
+    "encoder_frozen_during_training": true,
+    "decoder_layers_frozen": 11,
+    "decoder_layers_fine_tuned": 1,
+    "vocabulary_size": 76,
+    "training_epochs": 3,
+    "best_epoch": 3,
+    "export_type": "Compact fine-tuned checkpoint with pinned base model"
+}

@@ -1,0 +1,16 @@
+{
+    "model": "CRNN-BiLSTM",
+    "dataset": "Extended independent handwriting",
+    "preprocessing": "Original v1",
+    "total_samples": 10,
+    "correct_predictions": 4,
+    "incorrect_predictions": 6,
+    "accuracy_percent": 40.0,
+    "cer_percent": 14.7368,
+    "wer_percent": 63.6364,
+    "empty_predictions": 0,
+    "empty_rate_percent": 0.0,
+    "average_inference_seconds": 0.4063,
+    "total_evaluation_seconds": 4.0662,
+    "limitation": "Small independent dataset containing nine words and one phrase."
+}

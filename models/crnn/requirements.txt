@@ -1,0 +1,4 @@
+tensorflow==2.21.0
+numpy==2.4.6
+opencv-python-headless==5.0.0.93
+Pillow==11.3.0

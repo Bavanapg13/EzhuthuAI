@@ -1,0 +1,22 @@
+{
+    "Samples": 10,
+    "Correct": 9,
+    "Accuracy (%)": 90.0,
+    "CER (%)": 2.1052631578947367,
+    "WER (%)": 9.090909090909092,
+    "Space-independent CER (%)": 2.127659574468085,
+    "Single-word Accuracy (%)": 100.0,
+    "Multi-word Accuracy (%)": 0.0,
+    "Space Precision (%)": 0.0,
+    "Space Recall (%)": 0.0,
+    "Space F1 (%)": 0.0,
+    "Missing Boundaries": 0,
+    "Extra Boundaries": 0,
+    "Excluded Boundary Samples": 1,
+    "Boundary Coverage (%)": 90.0,
+    "Empty Predictions": 0,
+    "Average Inference (s)": 0.2789317340000025,
+    "Space Bias": 0.0,
+    "Dataset": "10-image handwriting benchmark",
+    "Best Epoch": 3
+}
