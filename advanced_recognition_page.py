@@ -1,4 +1,8 @@
 
+from cloud_runtime import configure_runtime
+configure_runtime()
+
+
 from pathlib import Path
 from PIL import Image, ImageOps
 from io import BytesIO
@@ -24,12 +28,9 @@ from report_generator import (
 APP_DIR = Path(__file__).resolve().parent
 
 
-@st.cache_resource
 def get_advanced_engine():
-
-    return EzhuthuAIEngine(
-        app_dir=APP_DIR
-    )
+    from shared_model_cache import get_shared_engine
+    return get_shared_engine()
 
 
 def confirmation_signature(image_hash, text, reference):

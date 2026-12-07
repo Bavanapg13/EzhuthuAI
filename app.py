@@ -1,4 +1,8 @@
 
+from cloud_runtime import configure_runtime
+configure_runtime()
+
+
 # Ensure local application modules are importable
 import sys
 from pathlib import Path
@@ -115,9 +119,9 @@ div[data-testid="stMetric"] {
 # MODEL CACHING
 # ==========================================================
 
-@st.cache_resource(show_spinner=False)
 def get_engine():
-    return EzhuthuAIEngine(APP_DIR)
+    from shared_model_cache import get_shared_engine
+    return get_shared_engine()
 
 
 # ==========================================================
